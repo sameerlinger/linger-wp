@@ -14,6 +14,15 @@ features:
   - farmActivity
   - bbq
   - cycling
+faqs:
+  - question: "What time is check-in at The Linger Farm?"
+    answer: "Check-in at The Linger Farm is from 1 pm. If you would like to arrive earlier or later, please tell us and we will do our best to arrange it."
+  - question: "Are pets allowed at The Linger Farm?"
+    answer: "Yes, well-trained pets are welcome at The Linger Farm. There is a one-time pet fee of ₹1,250 per booking, and pet meals are ₹1,000 per pet per night. Please let us know when you book."
+  - question: "How many people can The Linger Farm host?"
+    answer: "The Linger Farm has 6 rooms and sleeps up to 25 guests. Tell us your group size and we will suggest the right rooms."
+  - question: "Is there a place for my driver to stay at The Linger Farm?"
+    answer: "Yes, we have limited sleeping arrangements for your driver to stay at The Linger Farm. We can also take care of their meals, access to washrooms and hot water. Please mention it when you book."
 ---
 # The Linger Farm, Chettimani
 
